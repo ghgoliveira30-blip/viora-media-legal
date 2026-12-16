@@ -13,7 +13,11 @@
     .links { display: flex; gap: 16px; margin-top: 24px; flex-wrap: wrap; }
     .btn { display: inline-block; padding: 12px 20px; border-radius: 8px; background: #111827; color: #fff; font-weight: 600; }
     .btn:hover { background: #1f2937; text-decoration: none; }
-    footer { margin-top: 28px; font-size: 0.9rem; color: #6b7280; }
+    .yt-badge { display: inline-flex; align-items: center; gap: 12px; margin-top: 20px; padding: 12px 18px; border-radius: 10px; background: #f9fafb; border: 1px solid #e5e7eb; }
+    .yt-badge-text { font-size: 0.95rem; color: #111827; }
+    .yt-badge-text small { display: block; color: #4b5563; font-size: 0.85rem; }
+    .compliance { margin-top: 20px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 0.92rem; color: #374151; }
+    footer { margin-top: 24px; font-size: 0.9rem; color: #6b7280; }
   </style>
 </head>
 <body>
@@ -21,10 +25,30 @@
     <h1>Viora Media Studio</h1>
     <p><strong>Viora Media</strong> is an independent digital animation producer creating original educational, science, historical, and family animated videos across its owned-and-operated channels.</p>
     <p><strong>Viora Media Studio</strong> is our private, internal scheduling and analytics tool used exclusively by our internal team to publish and manage our own channels.</p>
+
+    <div class="yt-badge" aria-label="Developed with YouTube API Services">
+      <svg width="42" height="30" viewBox="0 0 42 30" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YouTube logo">
+        <rect width="42" height="30" rx="7" fill="#FF0000"/>
+        <polygon points="17,9 17,21 28,15" fill="#FFFFFF"/>
+      </svg>
+      <div class="yt-badge-text">
+        <strong>YouTube</strong> — Powered by YouTube API Services
+        <small>Internal publishing &amp; analytics workflow for Viora Media owned YouTube channels</small>
+      </div>
+    </div>
+
     <div class="links">
       <a class="btn" href="./privacy.html">Privacy Policy / Política de Privacidade</a>
       <a class="btn" href="./terms.html">Terms of Service / Termos de Serviço</a>
     </div>
+
+    <div class="compliance">
+      This internal API client uses <strong>YouTube API Services</strong>. By using it, our operators agree to the
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and acknowledge the
+      <a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+      Access can be revoked anytime via <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">Google Security Settings</a>.
+    </div>
+
     <footer>
       Contact / Contato: <a href="mailto:vioramedia.en@gmail.com">vioramedia.en@gmail.com</a> · <a href="mailto:vioramedia.pt@gmail.com">vioramedia.pt@gmail.com</a>
     </footer>
